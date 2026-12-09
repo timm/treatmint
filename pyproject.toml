@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treatmint"
+dynamic = ["version"]
+description = "Tables, trees, Bayes, kNN, optimizers and ten skills."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE.md"]
+authors = [{name = "Tim Menzies"}]
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/timm/treatmint"
+
+[tool.setuptools]
+packages = ["treatmint"]
+
+[tool.setuptools.dynamic]
+version = {attr = "treatmint.__version__"}
